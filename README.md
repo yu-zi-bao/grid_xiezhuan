@@ -6,7 +6,7 @@
 
 ```bash
 cd C:\Users\Administrator\.fxz\skills\nip_inout_list-2\scripts
-run_full_flow.cmd
+run_full_flow.cmd13600983382
 ```
 
 ### 方法二：分步执行

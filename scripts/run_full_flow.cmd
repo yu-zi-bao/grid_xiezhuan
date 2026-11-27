@@ -48,7 +48,7 @@ ping 127.0.0.1 -n 3 >nul
 
 echo.
 echo [步骤 1/7] 填写手机号并登录...
-"C:\Users\Administrator\.fxz\skills\playwright-cli\assets\playwright-cli.exe" -s=nip_test fill "手机号" "13850686599"
+"C:\Users\Administrator\.fxz\skills\playwright-cli\assets\playwright-cli.exe" -s=nip_test fill "手机号" "13600983382"
 "C:\Users\Administrator\.fxz\skills\playwright-cli\assets\playwright-cli.exe" -s=nip_test click "登录"
 
 echo.
